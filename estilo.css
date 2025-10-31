@@ -1,0 +1,64 @@
+:root{
+    --primary-color: #68778dff;
+    --second-color: #d6e2f0ff;
+    --color-dark: #1f3251ff;
+    --font-style: "Outfit", sans-serif;
+}
+
+
+body, html{
+    font-family: var(--font-style);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--second-color); 
+}
+
+.container{
+    width: 320px;
+    background-color: #ffff;
+    padding: 1rem;
+    border-radius: 16px;
+}
+
+.card .image img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.cardText{
+    text-align: center;
+    width: 300px;
+}
+
+.cardText h1{
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-dark);
+}
+
+.cardText p{
+    font-size: 15px;
+    font-weight: 400;
+    white-space: pre-line;
+    line-height: 1.4rem;
+    text-align: center;
+    color: var(--primary-color);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
